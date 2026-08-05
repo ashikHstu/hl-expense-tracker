@@ -1,0 +1,85 @@
+{
+  "transactions": [
+    {
+      "id": "t1",
+      "date": "2026-08-01",
+      "type": "contribute",
+      "description": "Initial Capital Contribution by Owner",
+      "amount": 50000
+    },
+    {
+      "id": "t2",
+      "date": "2026-08-02",
+      "type": "expense",
+      "description": "Website hosting & domain registration",
+      "amount": 1200
+    },
+    {
+      "id": "t3",
+      "date": "2026-08-03",
+      "type": "sell",
+      "description": "Premium Silk Saree - Order #1002",
+      "amount": 4500
+    },
+    {
+      "id": "t4",
+      "date": "2026-08-04",
+      "type": "expense",
+      "description": "Fabric procurement from local suppliers",
+      "amount": 15000
+    },
+    {
+      "id": "t5",
+      "date": "2026-08-05",
+      "type": "sell",
+      "description": "Handcrafted Kurti - Order #1003",
+      "amount": 2800
+    },
+    {
+      "id": "t6",
+      "date": "2026-08-05",
+      "type": "sell",
+      "description": "Embroidered Dupatta - Order #1004",
+      "amount": 1500
+    },
+    {
+      "id": "t7",
+      "date": "2026-08-06",
+      "type": "expense",
+      "description": "Packaging boxes & shipping bag purchase",
+      "amount": 800
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Royal Jamdani Saree",
+      "quantity": 12,
+      "priceCode": "HL-JS-85"
+    },
+    {
+      "id": "p2",
+      "name": "Premium Cotton Panjabi",
+      "quantity": 25,
+      "priceCode": "HL-CP-22"
+    },
+    {
+      "id": "p3",
+      "name": "Designer Georgette Kameez",
+      "quantity": 8,
+      "priceCode": "HL-GK-45"
+    },
+    {
+      "id": "p4",
+      "name": "Handcrafted Floral Kurti",
+      "quantity": 18,
+      "priceCode": "HL-FK-18"
+    },
+    {
+      "id": "p5",
+      "name": "Silk Dupatta - Golden Border",
+      "quantity": 30,
+      "priceCode": "HL-SD-12"
+    }
+  ]
+}
