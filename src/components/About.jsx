@@ -13,7 +13,7 @@ export default function About() {
         </div>
         <div style={styles.heroText}>
           <h1 style={styles.title}>HOSNE-LIL</h1>
-          <p style={styles.tagline}>Redefining Fashion & Elegance Since 2024</p>
+          <p style={styles.tagline}>Redefining Fashion & Elegance Since 2026</p>
           <div style={styles.separator}></div>
           <p style={styles.description}>
             Hosne-Lil is a premier online boutique catering to individuals who appreciate fine craftsmanship, exceptional fabrics, and timeless style. From royal traditional sarees like Jamdani to contemporary, fashionable kurtis and elegant menswear, we curate only the best items to brighten up your celebrations and everyday styling.
@@ -103,7 +103,7 @@ export default function About() {
             <span style={styles.contactLabel}>Store Location</span>
           </div>
           <div style={styles.contactInfoRow}>
-            <p style={styles.contactValue}>Dhaka, Bangladesh</p>
+            <p style={styles.contactValue}>186/1, Nahar Bhaban, Dewanpara koborsthan road, Vashantek, Dhaka-1206, Bangladesh</p>
           </div>
           <span style={styles.contactSubtext}>Online hub operations & logistics</span>
         </div>
