@@ -39,7 +39,7 @@ export default function About() {
           </div>
           <h3 style={styles.cardTitle}>Artisanal Pride</h3>
           <p style={styles.cardText}>
-            We support local weavers and craftsmen across Bangladesh, helping preserve our rich heritage while delivering it to your doorstep.
+            We support local weavers and craftsmen across Bangladesh, helping preserve our rich heritage while delivering it to your doorstep. We have different products including watches, shoes etc.
           </p>
         </div>
 
