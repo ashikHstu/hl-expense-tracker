@@ -181,7 +181,7 @@ export default function ProductDetails({ products, onAddProduct, onUpdateProduct
           {filteredProducts.length === 0 ? (
             <div style={styles.emptyState}>
               <ShoppingBag size={40} color="var(--text-muted)" style={{ marginBottom: '1rem' }} />
-              <p style={{ color: 'var(--text-secondary)' }}>No products in stock match your search.</p>
+              <p style={{ color: 'var(--text-secondary)' }}>No products in stock match your search, Please try different keywords.</p>
             </div>
           ) : (
             <table style={styles.table}>
